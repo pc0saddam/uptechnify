@@ -1,0 +1,302 @@
+/* =========== RESPONSIVE STYLES =========== */
+
+/* Large Screens (max-width: 1200px) */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+    
+    .hero-title {
+        font-size: 42px;
+    }
+    
+    .choose-grid,
+    .mission-grid,
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+    }
+    
+    .process-steps,
+    .dev-process-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Medium Screens (max-width: 992px) */
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+    
+    .hero .container,
+    .about-content,
+    .service-overview,
+    .about-overview,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 38px;
+    }
+    
+    .hero-actions {
+        justify-content: center;
+    }
+    
+    .services-grid,
+    .portfolio-grid,
+    .blog-grid,
+    .detailed-services,
+    .tech-categories,
+    .faq-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tech-logos {
+        gap: 30px;
+    }
+    
+    .tech-logo i {
+        font-size: 40px;
+    }
+    
+    .expertise-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Small Screens (max-width: 768px) */
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: var(--shadow-lg);
+        padding: 20px;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+    }
+    
+    .nav-menu.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .nav-item {
+        width: 100%;
+    }
+    
+    .nav-link {
+        display: block;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .nav-link.active::after {
+        display: none;
+    }
+    
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        padding: 0;
+        margin-left: 20px;
+        display: none;
+    }
+    
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+    
+    .nav-toggle {
+        display: block;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .section-title {
+        font-size: 30px;
+    }
+    
+    .page-header,
+    .hero {
+        padding-top: 120px;
+    }
+    
+    .page-header h1,
+    .hero-title {
+        font-size: 32px;
+    }
+    
+    .page-header p,
+    .hero-subtitle {
+        font-size: 16px;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-large {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .about-stats,
+    .services-grid,
+    .choose-grid,
+    .mission-grid,
+    .team-grid,
+    .portfolio-grid,
+    .blog-grid,
+    .detailed-services,
+    .dev-process-steps,
+    .testimonials-grid,
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tech-logos {
+        gap: 20px;
+    }
+    
+    .tech-logo i {
+        font-size: 36px;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .process-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .contact-form-container {
+        padding: 30px 25px;
+    }
+    
+    .map-container {
+        height: 300px;
+    }
+}
+
+/* Extra Small Screens (max-width: 576px) */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .section {
+        padding: 50px 0;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .page-header h1,
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .about-text h3 {
+        font-size: 24px;
+    }
+    
+    .stat-number {
+        font-size: 28px;
+    }
+    
+    .service-card,
+    .choose-item,
+    .mission-card,
+    .team-member,
+    .portfolio-item,
+    .blog-card,
+    .testimonial-card,
+    .faq-item {
+        padding: 25px 20px;
+    }
+    
+    .tech-logos {
+        gap: 15px;
+    }
+    
+    .tech-logo i {
+        font-size: 32px;
+    }
+    
+    .cta-content h2 {
+        font-size: 28px;
+    }
+    
+    .footer {
+        padding: 60px 0 20px;
+    }
+    
+    .process-steps {
+        grid-template-columns: 1fr;
+    }
+    
+    .portfolio-filters,
+    .blog-categories {
+        gap: 10px;
+    }
+    
+    .filter-btn,
+    .category-btn {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+    
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+    
+    .newsletter-form input {
+        width: 100%;
+    }
+}

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About TechSolutions - Learn about our mission, vision, and team">
+    <title>About Us | TechSolutions</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.png">
+</head>
+<body>
+    <!-- Header & Navigation -->
+     <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                <img src="images/logos.png" alt="logos" class="logo-icon">
+                <div class="logo-icon"></div>
+                </a>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item dropdown"><a href="services.html" class="nav-link dropdown-toggle">Services <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="web-design.html" class="dropdown-item active">Web Design</a>
+                                <a href="web-development.html" class="dropdown-item">Web Development</a>
+                                <a href="mobile-app.html" class="dropdown-item">App Development</a>
+                                <a href="digital-marketing.html" class="dropdown-item">Digital Marketing</a>
+                                <a href="seo-smo.html" class="dropdown-item">SEO | SMO</a>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                    <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Our Portfolio</h1>
+                <p>Explore real projects where strategy, technology, and performance come together to drive measurable business growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section portfolio-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Work</span>
+                <h2 class="section-title">Performance-Focused</h2>
+                <p class="section-description">Projects That Turn Ideas Into High-Performance Digital Solutions Discover how we build websites, apps, and marketing systems that deliver real growth.</p>
+            </div>
+            
+            <!-- Portfolio Filters -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web-design">Web Design</button>
+                <button class="filter-btn" data-filter="web-development">Web Development</button>
+                <button class="filter-btn" data-filter="mobile-app">Mobile Apps</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+                <button class="filter-btn" data-filter="digital-marketing">Digital Marketing</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-category="web-design web-development">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Corporate Website">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Web Design & Development</span>
+                        <h3 class="portfolio-title">Corporate Website Redesign</h3>
+                        <p class="portfolio-description">Modern Website Built to Increase Conversions & Brand Authority We transformed an outdated corporate site into a fast, mobile-optimized platform with improved UX, stronger branding, and CMS control — designed to convert visitors into leads.</p>
+                        <div class="portfolio-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-category="mobile-app">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fitness App">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Mobile App Development</span>
+                        <h3 class="portfolio-title">Fitness Tracking Mobile App</h3>
+                        <p class="portfolio-description">Scalable Fitness App Designed for Engagement & Growt We developed a cross-platform mobile app with workout tracking, nutrition planning, and progress analytics — built for performance, user retention, and future feature expansion.</p>
+                        <div class="portfolio-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-category="ecommerce web-development">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="E-Commerce Store">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">E-Commerce Development</span>
+                        <h3 class="portfolio-title">Online Retail Store</h3>
+                        <p class="portfolio-description">High-Performance E-Commerce Platform Built to Drive SalesCustom online store with secure payments, smart inventory tracking, and seamless user experience — optimized for conversions and scalable growth.</p>
+                        <div class="portfolio-tech">
+                            <span>Shopify</span>
+                            <span>React</span>
+                            <span>Stripe API</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-item" data-category="digital-marketing">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Digital Marketing Campaign">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Digital Marketing</span>
+                        <h3 class="portfolio-title">SAAS Product Launch Campaign</h3>
+                        <p class="portfolio-description">Comprehensive digital marketing campaign including SEO, content marketing, social media, and PPC for a SAAS product launch.</p>
+                        <div class="portfolio-tech">
+                            <span>SEO</span>
+                            <span>PPC</span>
+                            <span>Content Strategy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="portfolio-item" data-category="web-design">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Agency Website">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Web Design</span>
+                        <h3 class="portfolio-title">Creative Agency Website</h3>
+                        <p class="portfolio-description">Modern, visually stunning website for a creative agency with portfolio showcase, case studies, and contact forms.</p>
+                        <div class="portfolio-tech">
+                            <span>WordPress</span>
+                            <span>Elementor</span>
+                            <span>Custom CSS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="portfolio-item" data-category="mobile-app">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Food Delivery App">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Mobile App Development</span>
+                        <h3 class="portfolio-title">Food Delivery Mobile App</h3>
+                        <p class="portfolio-description">Native iOS and Android food delivery app with restaurant listings, order tracking, payment integration, and driver management.</p>
+                        <div class="portfolio-tech">
+                            <span>Swift</span>
+                            <span>Kotlin</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 7 -->
+                <div class="portfolio-item" data-category="web-development">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Business Portal">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Web Development</span>
+                        <h3 class="portfolio-title">Business Management Portal</h3>
+                        <p class="portfolio-description">Custom business management portal with user authentication, dashboard, reporting, and integration with third-party APIs.</p>
+                        <div class="portfolio-tech">
+                            <span>Angular</span>
+                            <span>.NET Core</span>
+                            <span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 8 -->
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fashion E-Commerce">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">E-Commerce</span>
+                        <h3 class="portfolio-title">Fashion E-Commerce Store</h3>
+                        <p class="portfolio-description">High-end fashion e-commerce store with advanced filtering, size guides, lookbooks, and international shipping integration.</p>
+                        <div class="portfolio-tech">
+                            <span>Magento</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-description">Real stories from clients who transformed their business with our web, mobile, and digital marketing solutions.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"UpTechnify completely transformed our digital presence. Their team delivered a high-performance website and a powerful SEO strategy that increased our qualified leads by 150% in just six months. They are not just developers — they are true technology partners.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                        <!--    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"> --->
+                        </div>
+                        <div class="author-details">
+                            <h4>Syed Aftaab</h4>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>The mobile app developed by UpTechnify exceeded our expectations in every way. Performance, user experience, and scalability were outstanding. User engagement skyrocketed, and our customers love the new experience.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                             <!--    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"> --->
+                        </div>
+                        <div class="author-details">
+                            <h4>Rahul Singh</h4>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>UpTechnify’s digital marketing strategy delivered real, measurable growth. We saw a 300% increase in online sales and a major boost in brand visibility. Their data-driven approach and constant optimization made all the difference.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <!--    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"> --->
+                        </div>
+                        <div class="author-details">
+                            <h4>David</h4>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Build Something Powerful ?</h2>
+                <p>Let’s turn your idea into a scalable digital solution that drives growth, performance, and real results.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Book a Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo footer-logo">
+                        <img src="images/logos.png" alt="logos">
+                        <div class="logo-icon"></div>
+      <!--              <span class="logo-text">Up<span class="logo-highlight">Technify</span></span> -->
+                    </a>
+                    <p class="footer-description">UpTechnify is a results-focused IT and digital solutions company helping businesses grow through smart technology, web development, mobile apps, and performance-driven digital marketing. We build scalable solutions that turn digital presence into real business results.</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="web-design.html">Web Design</a></li>
+                        <li><a href="web-development.html">Web Development</a></li>
+                        <li><a href="mobile-app.html">Mobile App Development</a></li>
+                        <li><a href="digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="seo-smo.html">SEO & SMO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Andheri East Mumbai 400059</li>
+                        <li><i class="fas fa-phone"></i> +966595821283</li>
+                        <li><i class="fas fa-envelope"></i> info@uptechnify.com</li>
+                 <!--   <li><i class="fas fa-clock"></i> Mon-Fri: 9am-6pm</li> -->
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 UpTechnify. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
